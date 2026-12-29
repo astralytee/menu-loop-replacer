@@ -1,0 +1,41 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "astralytee.menu_loop_replacer",
+	"name": "Runtime Menu Music Switcher",
+	"version": "v1.2.0",
+	"developer": "astralytee",
+	"description": "Switch Geometry Dash's menu music (menuloop) at runtime with custom audio tracks from any folder without restarting the game.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.1"
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable Custom Menu Music",
+			"description": "Enable or disable custom menu music substitution.",
+			"default": true
+		},
+		"mute-menu-loop": {
+			"type": "bool",
+			"name": "Mute Menu Loop",
+			"description": "Mute the menu soundtrack entirely while leaving gameplay music and sound effects unaffected.",
+			"default": false
+		},
+		"music-folder": {
+			"type": "file",
+			"name": "Music Directory",
+			"description": "Folder containing your custom audio files (.mp3, .ogg, .wav, .flac).",
+			"folder": true,
+			"default": ""
+		},
+		"hide-extension": {
+			"type": "bool",
+			"name": "Hide File Extensions",
+			"description": "Hide file extensions in the track selection list.",
+			"default": true
+		}
+	}
+}
