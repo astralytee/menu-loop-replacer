@@ -1,10 +1,10 @@
 # Runtime Menu Music Switcher (`menuloop` Replacer)
 
-[![Download .geode](https://img.shields.io/badge/Download-.geode-2ea44f?style=for-the-badge)](https://github.com/astralytee/menu-loop-replacer/releases/latest/download/nneax.menu_loop_replacer.geode)
+[![Download .geode](https://img.shields.io/badge/Download-.geode-2ea44f?style=for-the-badge)](https://github.com/astralytee/menu-loop-replacer/releases/latest/download/astralytee.menu_loop_replacer.geode)
 
-> **One-click download:** [Download latest `.geode` (v1.2.0)](https://github.com/astralytee/menu-loop-replacer/releases/latest/download/nneax.menu_loop_replacer.geode) — drop it into your Geometry Dash `geode/mods/` folder.
+> **One-click download:** [Download latest `.geode` (v1.2.0)](https://github.com/astralytee/menu-loop-replacer/releases/latest/download/astralytee.menu_loop_replacer.geode) â€” drop it into your Geometry Dash `geode/mods/` folder.
 
-A native C++ Geode mod for **Geometry Dash 2.2091** that lets you replace the game's menu soundtrack (`menuloop.mp3`) with any custom audio track (`.mp3`, `.ogg`, `.wav`, `.flac`) at runtime—without ever having to restart the game.
+A native C++ Geode mod for **Geometry Dash 2.2091** that lets you replace the game's menu soundtrack (`menuloop.mp3`) with any custom audio track (`.mp3`, `.ogg`, `.wav`, `.flac`) at runtimeâ€”without ever having to restart the game.
 
 ---
 
